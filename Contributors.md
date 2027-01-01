@@ -1,10 +1,10 @@
 
 Hello Everyone
-- [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
+- [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vaishnavi902)
   "**Taking my first step into open source! Explore my first contributions here."** 🌱
-[**First Source Contributions**](https://github.com/Shakthivelk24/first-contributions/tree/main)
+[**First Source Contributions**](https://github.com/vaishnavi902/first-contributions/tree/main)
 - [![GitHub](https://img.shields.io/badge/VedantTiwari23-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VedantTiwari23)
-  **Vedant Tiwari: my first step into open source!** 🌱
+  **Vaishnavi Ghadge: my first step into open source!** 🌱
   [**My First Contribution**](https://github.com/VedantTiwari23/first-contributions/tree/main)
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
@@ -10821,3 +10821,4 @@ C
 [Sachin Kumar](https://github.com/Sachin-SDE12)
 - [Nandini Kale](https://github.com/nandini-cyber)
 - [Pchesik](https://github.com/Pchesik)
+- [Vaishnavi](https://github.com/vaishnavi902)
